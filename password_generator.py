@@ -12,7 +12,6 @@ def generate_password(length, use_letters=True, use_numbers=True, use_symbols=Tr
     if not characters:
         return None
     return ''.join(random.choice(characters) for _ in range(length))
-
 def main():
     try:
         length = int(input("Enter password length: "))
@@ -33,6 +32,5 @@ def main():
             print("No character types selected.")
     except ValueError:
         print("Invalid input. Length must be an integer.")
-
 if __name__ == "__main__":
     main()
